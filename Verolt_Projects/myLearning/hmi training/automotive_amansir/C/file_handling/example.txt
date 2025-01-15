@@ -1,0 +1,5 @@
+Hello, World! This is a text file.
+We are writing lines with fprintf.
+A
+Appending this line with fputs.
+100 3.140000 SampleText

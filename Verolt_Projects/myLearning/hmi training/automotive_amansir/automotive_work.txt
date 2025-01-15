@@ -1,0 +1,63 @@
+The NCV7723B is a six channel half−bridge driver with protection
+features designed specifically for automotive and industrial motion
+control applications. The product has independent controls and
+diagnostics, and the drivers can be operated in forward, reverse, brake,
+and high impedance states. The device is controlled via a 16 bit SPI
+interface and is daisy chain compatible. Outputs 1 and 2 can be
+controlled through an external PWM signal.
+
+
+An SBC is an integrated component that combines common system features 
+required on Automotive ECUs such as: communication transceivers, voltage regulators,
+diagnostics and supervision functions, switches and wake inputs.
+
+(NVM) is a type of memory that retains its stored information even 
+when power is removed. This makes it ideal for use in embedded systems, 
+which often need to store data that must be preserved even when the system is turned off or rebooted.
+
+
+1. Engine Control Module (ECM)
+2. Transmission Control Module (TCM)
+3. Body Control Module (BCM)
+4. Anti-Lock Brake System (ABS) Control Module
+5. Airbag Control Module
+6. Fuel Injection Control Module (FICM)
+7. Electronic Stability Control (ESC) Module
+8. Adaptive cruise control (ACC)
+9. Active front steering (AFS)
+10. Advanced front lighting system (AFS)
+11. Battery junction box (BJB)
+12. Battery Management System (BMS)
+13. Climate Control Module.
+14. Electronic Power Assisted Steering (EPAS)
+15. Head Unit
+16. Traction Control System (TCS)
+17. Trailer Module
+18. Immobilizer
+19. Automatic seat adjustment
+20. Tyre Pressure Monitoring System (TPMS)
+21. Telematics Control Unit (TCU)
+22. ADAS sensor fusion ECU
+23. Smart Damping Control (SDC)
+24. In Vehicle Infotainments (IVI)
+25. PEPS (Passive Entry Passive Start)
+26. HVAC (Heating, Ventilation, and Air Conditioning )
+27. RPAS (Rear Parking Assist System)
+28. RLS ECU (Rain / Light Sensor)
+29. Airbag ECU
+30. Sunroof Control ECU
+
+Electrical components help a circuit to function. 
+These components produce, convert, and transmit electrical energy. 
+
+A capacitor is an electronic device that stores charge and energy. Capacitors can give off 
+energy much faster than batteries can, resulting in much higher power density than batteries.
+
+
+Transistors are components of electric circuits that can act as amplifiers and as switches.
+Bipolar junction transistors (BJT) are composed of three doped semiconductors. 
+NPN transistors have a thin p-doped region between two n-doped sections while 
+PNP transistors have a thin n-doped region between two p-doped sections.
+ It usually functions as an amplifier or a switching device. 
+
+

@@ -1,0 +1,2 @@
+C:\Software\mingw64\bin\ar.exe qc libadd.a CMakeFiles/add.dir/src/add.cpp.obj
+C:\Software\mingw64\bin\ranlib.exe libadd.a

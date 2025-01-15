@@ -1,0 +1,25 @@
+
+testing & maintenance
+
+test Requirement Analysis:
+involves gathering information about the desired features, functionalities, and performance expectations.
+
+Test Planning: 
+Develop a test plan that outlines the testing objectives, scope, test cases, and test data.
+
+Test Design:
+test cases should cover all possible scenarios and ensure maximum test coverage for the infotenment system.
+
+Test Environment Setup:
+set up a dedicated test environment that closely works on the actual production environment.
+
+Test Execution:
+Execute the test cases according to the test plan. 
+This involves running the software, inputting test data, and comparing the actual results with the expected results
+
+
+Release and Deployment: 
+Once all defects have been resolved, prepare the software for release and deployment.
+
+Maintenance:
+monitoring the software's performance, collecting user feedback, and implementing necessary updates or patches.

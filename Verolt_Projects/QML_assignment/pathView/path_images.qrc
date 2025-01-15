@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>cool.png</file>
+        <file>diamond.png</file>
+        <file>image-files.png</file>
+        <file>planet.png</file>
+    </qresource>
+</RCC>
