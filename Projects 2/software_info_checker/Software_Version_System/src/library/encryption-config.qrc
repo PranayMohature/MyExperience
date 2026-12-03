@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/encryption">
+        <file>config.ini</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,44 @@
+{
+  "version_info": [
+    {
+      "product_id": 0,
+      "product": "Uperlogic",
+      "latest_version": {
+        "major": 1,
+        "minor": 3,
+        "patch": 4
+      },
+      "link": "http://fatke.com/uperlogic_sign_installer.exe"
+    },
+    {
+      "product_id": 1,
+      "product": "FvDesigner",
+      "latest_version": {
+        "major": 6,
+        "minor": 1,
+        "patch": 4
+      },
+      "link": "http://fatke.com/fvdesigner_installer.exe"
+    },
+    {
+      "product_id": 2,
+      "product": "TestApp",
+      "latest_version": {
+        "major": 1,
+        "minor": 0, 
+        "patch": 0
+      },
+      "link": "http://example.com/testapp_installer.exe"
+    },
+    {
+      "product_id": 3,
+      "product": "NewApp",
+      "latest_version": {
+        "major": 1,
+        "minor": 5,
+        "patch": 5
+      },
+      "link": "http://fatke.com/newapp_installer.exe"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  version-server:
+    build: .
+    ports:
+      - "3333:3333"
+    volumes:
+      - ./version-data.json:/app/version-data.json
+      - ./logs:/app/logs
+      
+    restart: unless-stopped
+
+    environment:
+      - PORT=3333 
+      - NODE_ENV=production
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

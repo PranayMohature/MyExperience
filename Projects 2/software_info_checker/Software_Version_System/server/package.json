@@ -1,0 +1,30 @@
+{
+  "name": "version-check-server",
+  "version": "1.0.0",
+  "description": "Software Version Check Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "docker-build": "docker build -t version-check-server .",
+    "docker-run": "docker run -p 3333:3333 version-check-server",
+    "production": "NODE_ENV=production node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "ini": "^6.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [
+    "version",
+    "update",
+    "server"
+  ],
+  "author": "Fatek_Dev",
+  "license": "MIT"
+}

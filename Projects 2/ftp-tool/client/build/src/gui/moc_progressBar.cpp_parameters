@@ -1,0 +1,6 @@
+-IC:/Users/Fatek/Desktop/VS_proj/ftp-tool/client
+-IC:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/build
+-DWIN32
+-o
+C:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/build/src/gui/moc_progressBar.cpp
+C:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/src/gui/progressBar.h

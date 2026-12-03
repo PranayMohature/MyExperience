@@ -1,0 +1,3737 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1872</width>
+    <height>1359</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="windowTitle">
+   <string>RTD/TC__Tool_V-1.1</string>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <property name="toolButtonStyle">
+   <enum>Qt::ToolButtonStyle::ToolButtonIconOnly</enum>
+  </property>
+  <property name="dockOptions">
+   <set>QMainWindow::DockOption::AllowTabbedDocks|QMainWindow::DockOption::AnimatedDocks|QMainWindow::DockOption::GroupedDragging</set>
+  </property>
+  <property name="unifiedTitleAndToolBarOnMac">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_20">
+    <item row="0" column="0" colspan="4">
+     <widget class="QWidget" name="topControlWidget" native="true">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="0" column="0">
+        <widget class="QComboBox" name="comboPort"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QPushButton" name="btnAttach">
+         <property name="text">
+          <string>Attach</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="labelOSVersion">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <pointsize>10</pointsize>
+          </font>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::NoFrame</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <property name="text">
+          <string>OS Version :</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QLineEdit" name="lineEditOSVersion"/>
+       </item>
+       <item row="0" column="4">
+        <widget class="QLabel" name="labelProduct">
+         <property name="font">
+          <font>
+           <pointsize>10</pointsize>
+          </font>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::NoFrame</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <property name="text">
+          <string>Product :</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="5">
+        <widget class="QLineEdit" name="lineEditProduct"/>
+       </item>
+       <item row="0" column="6">
+        <widget class="QLabel" name="labelTotalCH">
+         <property name="font">
+          <font>
+           <pointsize>10</pointsize>
+          </font>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::NoFrame</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <property name="text">
+          <string>Total CH :</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="7">
+        <widget class="QLineEdit" name="lineEditTotalCH"/>
+       </item>
+       <item row="1" column="0" colspan="6">
+        <layout class="QGridLayout" name="gridLayout_22">
+         <item row="0" column="1">
+          <widget class="QPushButton" name="btnCJTGain32Offset">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN32_OFFSET</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QPushButton" name="btnTCGain32">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN32_GAIN</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QPushButton" name="btnTCGain64">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN64_GAIN</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="0">
+          <widget class="QPushButton" name="btnCJTOffset">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CJT_OFFSET</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QPushButton" name="btnCJTGain64Offset">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN64_OFFSET</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="3">
+          <widget class="QPushButton" name="btnCJTGain128Offset">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN128_OFFSET</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QPushButton" name="btnTCGain128">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>TC GAIN128_GAIN</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="2" column="0" colspan="4">
+     <layout class="QGridLayout" name="gridLayout_14">
+      <item row="1" column="3">
+       <widget class="QGroupBox" name="groupBoxCH7">
+        <property name="title">
+         <string>CH7</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_11">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_77">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_78">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_79">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_80">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_81">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_82">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_83">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_84">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_85">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_86">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_87">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_88">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_89">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_90">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH7Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH7Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH7TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH7TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="3" column="2">
+       <widget class="QGroupBox" name="groupBoxCH14">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH14</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_24">
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeTGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeSOffset"/>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_231">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeEGain"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_232">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_233">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeJGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeROffset"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_234">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_235">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_236">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_237">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeBOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeSGain"/>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_238">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_239">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH14Calibrated"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeEOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeNOffset"/>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_240">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_241">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_242">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeTOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeBGain"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeNGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH14Raw"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_243">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeKGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeKOffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH14TypeRGain"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH14TypeJOffset"/>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_244">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QGroupBox" name="groupBoxCH12">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH12</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_21">
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeTGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeSOffset"/>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_203">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeEGain"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_204">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_205">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeJGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeROffset"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_206">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_207">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_208">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_209">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeBOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeSGain"/>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_210">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_211">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH12Calibrated"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeEOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeNOffset"/>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_212">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_213">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_214">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeTOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeBGain"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeNGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH12Raw"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_215">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeKGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeKOffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH12TypeRGain"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH12TypeJOffset"/>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_216">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QGroupBox" name="groupBoxCH1">
+        <property name="title">
+         <string>CH1</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_7">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_21">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_22">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_23">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_24">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_25">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_26">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_27">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_28">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_29">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_30">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_31">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_32">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_33">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_34">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH1Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH1Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH1TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH1TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QGroupBox" name="groupBoxCH4">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH4</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_12">
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeROffset"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_104">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeKOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeJGain"/>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_97">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeJOffset"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_102">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_95">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_103">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH4Calibrated"/>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_101">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeRGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH4Raw"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_100">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeTOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeNOffset"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeEOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeBGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeSOffset"/>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_93">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeKGain"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeTGain"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeEGain"/>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_91">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH4TypeBOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeNGain"/>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_98">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH4TypeSGain"/>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_96">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_99">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_92">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_94">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QGroupBox" name="groupBoxCH13">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH13</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_23">
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeTGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeSOffset"/>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_217">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeEGain"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_218">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_219">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeJGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeROffset"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_220">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_221">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_222">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_223">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeBOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeSGain"/>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_224">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_225">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH13Calibrated"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeEOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeNOffset"/>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_226">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_227">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_228">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeTOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeBGain"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeNGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH13Raw"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_229">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeKGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeKOffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH13TypeRGain"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH13TypeJOffset"/>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_230">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="0" column="3">
+       <widget class="QGroupBox" name="groupBoxCH3">
+        <property name="title">
+         <string>CH3</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_9">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_49">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_50">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_51">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_52">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_53">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_54">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_55">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_56">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_57">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_58">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_59">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_60">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_61">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_62">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH3Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH3Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH3TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH3TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QGroupBox" name="groupBoxCH0">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH0</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_6">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_20">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_16">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_11">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_10">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_15">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_17">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_19">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_13">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_7">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_8">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_12">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_18">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_9">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_14">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH0Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH0Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH0TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH0TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="3" column="3">
+       <widget class="QGroupBox" name="groupBoxCH15">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH15</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_25">
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeTGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeSOffset"/>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_245">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeEGain"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_246">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_247">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeJGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeROffset"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_248">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_249">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_250">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_251">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeBOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeSGain"/>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_252">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_253">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH15Calibrated"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeEOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeNOffset"/>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_254">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_255">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_256">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeTOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeBGain"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeNGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH15Raw"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_257">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeKGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeKOffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH15TypeRGain"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH15TypeJOffset"/>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_258">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QGroupBox" name="groupBoxCH8">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH8</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_16">
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeTGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeSOffset"/>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_136">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeEGain"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_133">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_142">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeJGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeROffset"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_139">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_141">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_145">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_134">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeBOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeSGain"/>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_146">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_138">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH8Calibrated"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeEOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeNOffset"/>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_137">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_143">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_140">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeTOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeBGain"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeNGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH8Raw"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_135">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeKGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeKOffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH8TypeRGain"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH8TypeJOffset"/>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_144">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QGroupBox" name="groupBoxCH5">
+        <property name="title">
+         <string>CH5</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_13">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_105">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_106">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_107">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_108">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_109">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_110">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_111">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_112">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_113">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_114">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_115">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_116">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_117">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_118">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH5Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH5Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH5TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH5TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="2" column="3">
+       <widget class="QGroupBox" name="groupBoxCH11">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH11</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_19">
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeROffset"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_175">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeKOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeJGain"/>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_176">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeJOffset"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_177">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_178">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_179">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH11Calibrated"/>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_180">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeRGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH11Raw"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_181">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeTOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeNOffset"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeEOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeBGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeSOffset"/>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_182">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeKGain"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeTGain"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeEGain"/>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_183">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH11TypeBOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeNGain"/>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_184">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH11TypeSGain"/>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_185">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_186">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_187">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_188">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QGroupBox" name="groupBoxCH2">
+        <property name="title">
+         <string>CH2</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_8">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_35">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_36">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_37">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_38">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_39">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_40">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_41">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_42">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_43">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_44">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_45">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_46">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_47">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_48">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH2Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH2Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH2TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH2TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QGroupBox" name="groupBoxCH9">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH9</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_17">
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeROffset"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_147">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeKOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeJGain"/>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_148">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeJOffset"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_149">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_150">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_151">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH9Calibrated"/>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_152">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeRGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH9Raw"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_153">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeTOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeNOffset"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeEOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeBGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeSOffset"/>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_154">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeKGain"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeTGain"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeEGain"/>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_155">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH9TypeBOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeNGain"/>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_156">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH9TypeSGain"/>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_157">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_158">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_159">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_160">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="1" column="2">
+       <widget class="QGroupBox" name="groupBoxCH6">
+        <property name="title">
+         <string>CH6</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_10">
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_63">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_64">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_65">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_66">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_67">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_68">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_69">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_70">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_71">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_72">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_73">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_74">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_75">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_76">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH6Raw"/>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH6Calibrated"/>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeJOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeJGain"/>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeKOffset"/>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeKGain"/>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeTOffset"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeTGain"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeEOffset"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeEGain"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeNOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeNGain"/>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeBOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeBGain"/>
+         </item>
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeROffset"/>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeRGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH6TypeSOffset"/>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH6TypeSGain"/>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item row="2" column="2">
+       <widget class="QGroupBox" name="groupBoxCH10">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>CH10</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_18">
+         <item row="7" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeROffset"/>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="label_161">
+           <property name="text">
+            <string>Type_K</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeKOffset"/>
+         </item>
+         <item row="1" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeJGain"/>
+         </item>
+         <item row="7" column="0">
+          <widget class="QLabel" name="label_162">
+           <property name="text">
+            <string>Type_R</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeJOffset"/>
+         </item>
+         <item row="6" column="0">
+          <widget class="QLabel" name="label_163">
+           <property name="text">
+            <string>Type_B</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="label_164">
+           <property name="text">
+            <string>Type_T</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="4">
+          <widget class="QLabel" name="label_165">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>CV</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="4">
+          <widget class="QLineEdit" name="lineCH10Calibrated"/>
+         </item>
+         <item row="0" column="2">
+          <widget class="QLabel" name="label_166">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>GAIN</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="7" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeRGain"/>
+         </item>
+         <item row="1" column="4">
+          <widget class="QLineEdit" name="lineCH10Raw"/>
+         </item>
+         <item row="4" column="3">
+          <widget class="QLabel" name="label_167">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeTOffset"/>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeNOffset"/>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeEOffset"/>
+         </item>
+         <item row="6" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeBGain"/>
+         </item>
+         <item row="8" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeSOffset"/>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLabel" name="label_168">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>OFFSET</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeKGain"/>
+         </item>
+         <item row="3" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeTGain"/>
+         </item>
+         <item row="4" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeEGain"/>
+         </item>
+         <item row="8" column="0">
+          <widget class="QLabel" name="label_169">
+           <property name="text">
+            <string>Type_S</string>
+           </property>
+          </widget>
+         </item>
+         <item row="6" column="1">
+          <widget class="QLineEdit" name="lineCH10TypeBOffset"/>
+         </item>
+         <item row="5" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeNGain"/>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="label_170">
+           <property name="text">
+            <string>Type_J</string>
+           </property>
+          </widget>
+         </item>
+         <item row="8" column="2">
+          <widget class="QLineEdit" name="lineCH10TypeSGain"/>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="label_171">
+           <property name="text">
+            <string>Type_N</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="3">
+          <widget class="QLabel" name="label_172">
+           <property name="font">
+            <font>
+             <pointsize>8</pointsize>
+            </font>
+           </property>
+           <property name="text">
+            <string>ADC VALUE</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="label_173">
+           <property name="text">
+            <string>Type_E</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="4">
+          <widget class="QLabel" name="label_174">
+           <property name="font">
+            <font>
+             <bold>true</bold>
+            </font>
+           </property>
+           <property name="text">
+            <string>Calibrated</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignmentFlag::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="1" column="0">
+     <widget class="QGroupBox" name="groupBoxCJT">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Maximum" vsizetype="Maximum">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="title">
+       <string>CJT1</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="1" column="2">
+        <widget class="QLineEdit" name="lineCJTCalibrated"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_4">
+         <property name="text">
+          <string>ADC VALUE </string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="labelCJTCalibrated">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>Calibrated</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLabel" name="labelCJTCurrent">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>CV</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineCJTCurrent"/>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QGroupBox" name="groupBoxCJT2">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Maximum" vsizetype="Maximum">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="title">
+       <string>CJT2</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_5">
+       <item row="1" column="2">
+        <widget class="QLineEdit" name="lineCJTCalibrated2"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_119">
+         <property name="text">
+          <string>ADC VALUE </string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="labelCJTCalibrated2">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>Calibrated</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLabel" name="labelCJTCurrent2">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>CV</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineCJTCurrent2"/>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1" column="2">
+     <widget class="QGroupBox" name="groupBoxCJT3">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Maximum" vsizetype="Maximum">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="title">
+       <string>CJT1/CJT2 Difference</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_15">
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineCJTCurrent3"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLabel" name="labelCJTCurrent_5">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>CV</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_120">
+         <property name="text">
+          <string>ADC VALUE </string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusBar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

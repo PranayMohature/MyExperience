@@ -1,0 +1,20 @@
+{
+    "lang_support": [
+        {
+            "lang": "eng",
+            "display": "English"
+        },
+        {
+            "lang": "cht",
+            "display": "Chinese"
+        },
+        {
+            "lang": "jp",
+            "display": "Japanese"
+        },
+        {
+            "lang": "fr",
+            "display": "Français" 
+        }
+    ]
+}
