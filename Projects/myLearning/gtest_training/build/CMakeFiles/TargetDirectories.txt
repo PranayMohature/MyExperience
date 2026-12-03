@@ -1,5 +1,0 @@
-C:/Users/Pranay Mohature/Desktop/gtest_training/build/CMakeFiles/add.dir
-C:/Users/Pranay Mohature/Desktop/gtest_training/build/CMakeFiles/test_add.dir
-C:/Users/Pranay Mohature/Desktop/gtest_training/build/CMakeFiles/test.dir
-C:/Users/Pranay Mohature/Desktop/gtest_training/build/CMakeFiles/edit_cache.dir
-C:/Users/Pranay Mohature/Desktop/gtest_training/build/CMakeFiles/rebuild_cache.dir

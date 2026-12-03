@@ -1,6 +1,0 @@
-<RCC>
-    <qresource prefix="/">
-        <file>back.jpg</file>
-        <file>front.jpg</file>
-    </qresource>
-</RCC>

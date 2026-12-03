@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>call.png</file>
+        <file>home.png</file>
+        <file>navigation.png</file>
+    </qresource>
+</RCC>

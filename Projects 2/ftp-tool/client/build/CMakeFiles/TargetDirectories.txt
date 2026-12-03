@@ -1,0 +1,3 @@
+C:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/build/CMakeFiles/ftpClient.dir
+C:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/build/CMakeFiles/edit_cache.dir
+C:/Users/Fatek/Desktop/VS_proj/ftp-tool/client/build/CMakeFiles/rebuild_cache.dir

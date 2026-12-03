@@ -1,4 +1,0 @@
-mkdir build
-cmake -g "MinGW MakeFiles" ..
-make
-gcovr -r . --html --html-details -o coverage.html
