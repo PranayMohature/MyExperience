@@ -1,4 +1,0 @@
-C:/Users/Fatek/Desktop/VS_proj/ftp-tool/server/build/CMakeFiles/ftpServer.dir
-C:/Users/Fatek/Desktop/VS_proj/ftp-tool/server/build/CMakeFiles/edit_cache.dir
-C:/Users/Fatek/Desktop/VS_proj/ftp-tool/server/build/CMakeFiles/rebuild_cache.dir
-C:/Users/Fatek/Desktop/VS_proj/ftp-tool/server/build/CMakeFiles/ftpServer_autogen.dir

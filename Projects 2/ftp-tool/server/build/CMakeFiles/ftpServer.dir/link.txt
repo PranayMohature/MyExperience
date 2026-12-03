@@ -1,3 +1,0 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\ftpServer.dir/objects.a
-C:\Qt\Qt5.6.3\Tools\mingw492_32\bin\ar.exe qc CMakeFiles\ftpServer.dir/objects.a @CMakeFiles\ftpServer.dir\objects1.rsp
-C:\Qt\Qt5.6.3\Tools\mingw492_32\bin\g++.exe -Wl,--whole-archive CMakeFiles\ftpServer.dir/objects.a -Wl,--no-whole-archive -o ftpServer.exe -Wl,--out-implib,libftpServer.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ftpServer.dir\linkLibs.rsp
